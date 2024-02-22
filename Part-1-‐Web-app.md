@@ -1,6 +1,6 @@
 # Welcome to the Group3_Assignment2 wiki!
 ## the Sping boot app screenshot:
-![webHomepage](https://github.com/Roshan094/Group3_Assignment2/assets/158526207/378c04a7-1cf2-4c63-af82-8909bec47d1c)
+![webHomepage](https://github.com/Roshan094/Group3_Assignment2/assets/158526207/9fc63862-b2db-469b-a2c0-58decfff953d)
 
 ## Each member pages screenshots:
 ![Roshan-Profile](https://github.com/Roshan094/Group3_Assignment2/assets/158526207/cff9536e-bf26-46f3-af67-9250f25198c6)
